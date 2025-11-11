@@ -1,0 +1,40 @@
+DATA ANALYTICS PIPELINE - RESULTS SUMMARY
+================================================================================
+
+STABILITY BENCHMARKS
+--------------------------------------------------------------------------------
+Mean of Price_demand: 46.1146
+Standard deviation of Price_demand: 28.4426
+Mean of Sales Quantity: 759.9820
+Standard deviation of Sales Quantity: 748.8938
+
+STORE-LEVEL PRICING HETEROGENEITY (One-Way ANOVA)
+--------------------------------------------------------------------------------
+F-statistic: 0.9061
+P-value: 0.6461
+
+ASSOCIATION TEST (Chi-Square)
+--------------------------------------------------------------------------------
+Chi-square statistic: 0.0000
+P-value: 1.0000
+
+ARIMAX FORECASTING MODEL
+--------------------------------------------------------------------------------
+Mean Absolute Error (MAE): 342.7440
+Root Mean Squared Error (RMSE): 501.6151
+
+INTERPRETATION
+--------------------------------------------------------------------------------
+The one-way ANOVA test (F=0.9061, p=0.6461) reveals no statistically significant
+pricing heterogeneity across stores at the 0.05 significance level, suggesting that store-level
+pricing strategies are relatively uniform. The
+Chi-square test (χ²=0.0000, p=1.0000) reveals no significant
+association between marketing spend levels and promotional activity, indicating that marketing
+investments and promotions may operate independently or reflect
+underlying data limitations. The ARIMAX(1,1,1) model incorporating price and marketing spend as
+exogenous predictors achieves a holdout MAE of 342.7440 and RMSE of 501.6151, demonstrating
+moderate predictive capability for aggregated demand dynamics. The forecast visualization shows
+the model captures general trends but exhibits notable deviations, highlighting the complexity of
+multi-store, multi-product retail systems where unobserved factors including competitive actions,
+seasonality shifts, inventory constraints, and local market conditions contribute substantial
+residual variation beyond the measured pricing and marketing variables.
